@@ -15,6 +15,8 @@ I'm a full-stack developer in Ho Chi Minh City with 4+ years of experience, curr
 
 **[flask-sample-project](https://github.com/nguyenlongnhat238/flask-sample-project)** is a starting point for Flask projects: web pages and a JSON API on one service layer, with JWT, PostgreSQL, tests, Docker and CI.
 
+**[django-sample-project](https://github.com/nguyenlongnhat238/django-sample-project)** is a starting point for Django REST APIs: accounts with e-mail activation, JWT and social sign-in, Celery, PostgreSQL, tests, Docker and CI.
+
 **[dockerize-everything](https://github.com/nguyenlongnhat238/dockerize-everything)** has ready-to-copy Docker setups for Angular, React, Next.js, Node.js, Django, Laravel and Kong. CI builds and tests each one against a freshly generated project.
 
 ### Recent work
@@ -86,12 +88,12 @@ I'm a full-stack developer in Ho Chi Minh City with 4+ years of experience, curr
 
 <!-- activity:start -->
 ```text
-Python      █████████████░░░░░░░  63%
-HTML        ████░░░░░░░░░░░░░░░░  21%
-PHP         ██░░░░░░░░░░░░░░░░░░   9%
-JavaScript  █░░░░░░░░░░░░░░░░░░░   3%
+Python      ██████████████░░░░░░  68%
+HTML        ████░░░░░░░░░░░░░░░░  18%
+PHP         ██░░░░░░░░░░░░░░░░░░   8%
+JavaScript  █░░░░░░░░░░░░░░░░░░░   2%
 CSS         █░░░░░░░░░░░░░░░░░░░   2%
 ```
 
-Latest projects: **[keel](https://github.com/nguyenlongnhat238/keel)** (Python, Dec 2026), **[flask-sample-project](https://github.com/nguyenlongnhat238/flask-sample-project)** (Python, Dec 2026), **[dockerize-everything](https://github.com/nguyenlongnhat238/dockerize-everything)** (Dockerfile, Dec 2026)
+Latest projects: **[keel](https://github.com/nguyenlongnhat238/keel)** (Python, Dec 2026), **[flask-sample-project](https://github.com/nguyenlongnhat238/flask-sample-project)** (Python, Dec 2026), **[django-sample-project](https://github.com/nguyenlongnhat238/django-sample-project)** (Python, Dec 2026), **[dockerize-everything](https://github.com/nguyenlongnhat238/dockerize-everything)** (Dockerfile, Dec 2026)
 <!-- activity:end -->

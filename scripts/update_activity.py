@@ -15,7 +15,7 @@ README = Path(__file__).parent.parent / "README.md"
 USER = os.environ.get("GITHUB_REPOSITORY_OWNER", "nguyenlongnhat238")
 
 # Repositories shown under "Latest projects", in this order.
-PROJECTS = ["keel", "flask-sample-project", "dockerize-everything"]
+PROJECTS = ["keel", "flask-sample-project", "django-sample-project", "dockerize-everything"]
 # GitHub counts keel's Markdown/JSON templates as "Go Template"; they are not code.
 SKIP_LANGUAGES = {"Go Template", "Blade"}
 ROWS, BAR = 5, 20
