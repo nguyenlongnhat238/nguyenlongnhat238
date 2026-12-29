@@ -1,58 +1,39 @@
- <h1>Hi, I'm <span style="font-weight:bold;">Nguyen Long Nhat</span></h1>
- 
-  <a href="https://github.com/NguyenLongNhat238">My portfolio 👈</a>
- 
-  <br/>
- 
-<!-- 🤖 MY TOOLS & TECHNOLOGIES:
- 
-  <div style="display:flex; flex-wrap: wrap;">
-      <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-      <img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white">
-      <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white">
-      <img src="https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray">
-      <img src="https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch">
-      <img src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white">
-      <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white">
-      <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white">
-      <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB">
- </div>
- <br>
-   <div style="display:flex; flex-wrap: wrap;">
-      <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-      <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
-      <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-      <img sre="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white">
-      <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
-      <img src="https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white">
- </div>
- <br>
-   <div style="display:flex; flex-wrap: wrap;">
-      <img src="https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white">
-      <img src="https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white">
-      <img src="https://img.shields.io/badge/MySQL-045782?style=for-the-badge&logo=mysql&logoColor=white">
-      <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
-      <img src="https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white">
-      <img src="https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white">
- </div>
- <br>
- <div style="display:flex; flex-wrap: wrap;">
-      <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white">
-      <img src="https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white">
-      <img src="https://img.shields.io/badge/Rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white">
-      <img src="https://img.shields.io/badge/celery-%2337814A.svg?&style=for-the-badge&logo=celery&logoColor=white" />
-  </div>
-  <br/> -->
- 
-   [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nguyenlongnhat238&langs_count=10&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-   <details>
-   <summary>:eyes: Show my activities</summary>
-   
-   ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=nguyenlongnhat238\&show_icons=true\&bg_color=00000000)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img alt="Nguyen Long Nhat, full-stack developer and tech lead" src="./assets/banner-light.svg" width="100%">
+</picture>
 
-   </details>
+I'm a full-stack developer in Ho Chi Minh City with 4+ years of experience, currently tech lead across several web projects at Officience. I work mostly with Django and Node.js, from architecture and APIs to deployment and monitoring. Much of my recent work puts LLMs into real products.
 
-  📞 CONTACT ME:
-  <a href="mailto:kennguyen.cr1@gmail.com"><img src="https://img.shields.io/badge/-Gmail-F7F7F7?style=for-the-badge&logo=Gmail"> </a>
-  <a href="https://www.linkedin.com/in/nguyenlongnhat238/"> 	<img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /> </a>
+## Open source
 
+**[keel](https://github.com/nguyenlongnhat238/keel)**<br>
+A Claude Code plugin that gives a project its rules, permissions, security hooks and specialist AI agents, plus an MCP server for searching past work. It works with one repo or many.
+
+## Recent work
+
+- **AI in products:** Claude-generated insights on data-quality results, and document reading for PDFs and scans that can switch between Claude and Gemini.
+- **Architecture:** a single sign-on design that cut authentication issues by 70%, and a multi-layer API rate-limiting system.
+- **DevOps:** CI/CD pipelines with auto-deployment and rollback, Azure deployments, and central monitoring in Grafana with email alerts.
+- **Team:** a standard structure and rules for using AI coding tools across web projects, and mentoring a frontend developer to independent deployment.
+
+## What I work with
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/backend-dark.svg"><img alt="Backend: Python, Django, Flask, Node.js, Express, GraphQL" src="./assets/backend-light.svg" width="410"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/frontend-dark.svg"><img alt="Frontend: React, Next.js, TypeScript, JavaScript, HTML, CSS" src="./assets/frontend-light.svg" width="410"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/data-dark.svg"><img alt="Data and queues: PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, RabbitMQ, Celery" src="./assets/data-light.svg" width="410"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg"><img alt="Infrastructure: Docker, Linux servers, Azure, GitLab CI/CD, GitHub Actions, Grafana" src="./assets/tools-light.svg" width="410"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai-dark.svg"><img alt="AI: Claude, Gemini, Claude Code, Cursor, MCP servers, AI agents" src="./assets/ai-light.svg" width="410"></picture>
+</p>
+
+## GitHub activity
+
+<p>
+  <img alt="Most used languages" src="./profile/top-langs.svg">
+  <img alt="GitHub stats" src="./profile/stats.svg">
+</p>
+
+## Get in touch
+
+Email me at [kennguyen.cr1@gmail.com](mailto:kennguyen.cr1@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/nguyenlongnhat238/).
