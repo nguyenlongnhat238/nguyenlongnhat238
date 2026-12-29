@@ -14,8 +14,8 @@ from pathlib import Path
 README = Path(__file__).parent.parent / "README.md"
 USER = os.environ.get("GITHUB_REPOSITORY_OWNER", "nguyenlongnhat238")
 
-# Repositories shown under "Latest project", in this order.
-PROJECTS = ["keel"]
+# Repositories shown under "Latest projects", in this order.
+PROJECTS = ["keel", "flask-sample-project", "dockerize-everything"]
 # GitHub counts keel's Markdown/JSON templates as "Go Template"; they are not code.
 SKIP_LANGUAGES = {"Go Template", "Blade"}
 ROWS, BAR = 5, 20
@@ -54,7 +54,7 @@ def main():
     listed = [projects[name] for name in PROJECTS if name in projects]
     section = "```text\n" + "\n".join(lines) + "\n```\n"
     if listed:
-        section += f"\nLatest project: {', '.join(listed)}\n"
+        section += f"\nLatest projects: {', '.join(listed)}\n"
 
     text, count = re.subn(r"(<!-- activity:start -->\n).*?(<!-- activity:end -->)",
                           lambda m: m[1] + section + m[2], README.read_text(), flags=re.S)

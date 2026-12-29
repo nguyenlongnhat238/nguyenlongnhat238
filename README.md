@@ -13,6 +13,10 @@ I'm a full-stack developer in Ho Chi Minh City with 4+ years of experience, curr
 
 **[keel](https://github.com/nguyenlongnhat238/keel)** is a Claude Code plugin that gives a project its rules, permissions, security hooks and specialist AI agents, plus an MCP server for searching past work. It works with one repo or many.
 
+**[flask-sample-project](https://github.com/nguyenlongnhat238/flask-sample-project)** is a starting point for Flask projects: web pages and a JSON API on one service layer, with JWT, PostgreSQL, tests, Docker and CI.
+
+**[dockerize-everything](https://github.com/nguyenlongnhat238/dockerize-everything)** has ready-to-copy Docker setups for Angular, React, Next.js, Node.js, Django, Laravel and Kong. CI builds and tests each one against a freshly generated project.
+
 ### Recent work
 
 - **AI in products:** Claude-generated insights on data-quality results, and document reading for PDFs and scans that can switch between Claude and Gemini.
@@ -82,12 +86,12 @@ I'm a full-stack developer in Ho Chi Minh City with 4+ years of experience, curr
 
 <!-- activity:start -->
 ```text
-Python      ████████████░░░░░░░░  61%
-HTML        █████░░░░░░░░░░░░░░░  23%
-PHP         ██░░░░░░░░░░░░░░░░░░  10%
+Python      █████████████░░░░░░░  63%
+HTML        ████░░░░░░░░░░░░░░░░  21%
+PHP         ██░░░░░░░░░░░░░░░░░░   9%
 JavaScript  █░░░░░░░░░░░░░░░░░░░   3%
 CSS         █░░░░░░░░░░░░░░░░░░░   2%
 ```
 
-Latest project: **[keel](https://github.com/nguyenlongnhat238/keel)** (Python, Dec 2026)
+Latest projects: **[keel](https://github.com/nguyenlongnhat238/keel)** (Python, Dec 2026), **[flask-sample-project](https://github.com/nguyenlongnhat238/flask-sample-project)** (Python, Dec 2026), **[dockerize-everything](https://github.com/nguyenlongnhat238/dockerize-everything)** (Dockerfile, Dec 2026)
 <!-- activity:end -->
