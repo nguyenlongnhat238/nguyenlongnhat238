@@ -88,12 +88,12 @@ I'm a full-stack developer in Ho Chi Minh City with 4+ years of experience, curr
 
 <!-- activity:start -->
 ```text
-Python      ██████████████░░░░░░  68%
-HTML        ████░░░░░░░░░░░░░░░░  18%
-PHP         ██░░░░░░░░░░░░░░░░░░   8%
+Python      ██████████████░░░░░░  70%
+HTML        ███░░░░░░░░░░░░░░░░░  15%
+PHP         █░░░░░░░░░░░░░░░░░░░   7%
 JavaScript  █░░░░░░░░░░░░░░░░░░░   2%
-CSS         █░░░░░░░░░░░░░░░░░░░   2%
+Shell       █░░░░░░░░░░░░░░░░░░░   2%
 ```
 
-Latest projects: **[keel](https://github.com/nguyenlongnhat238/keel)** (Python, Dec 2026), **[flask-sample-project](https://github.com/nguyenlongnhat238/flask-sample-project)** (Python, Dec 2026), **[django-sample-project](https://github.com/nguyenlongnhat238/django-sample-project)** (Python, Dec 2026), **[dockerize-everything](https://github.com/nguyenlongnhat238/dockerize-everything)** (Dockerfile, Dec 2026)
+Latest projects: **[keel](https://github.com/nguyenlongnhat238/keel)** (Python, Dec 2026), **[flask-sample-project](https://github.com/nguyenlongnhat238/flask-sample-project)** (Python, Dec 2026), **[django-sample-project](https://github.com/nguyenlongnhat238/django-sample-project)** (Python, Dec 2026), **[dockerize-everything](https://github.com/nguyenlongnhat238/dockerize-everything)** (Shell, Dec 2026)
 <!-- activity:end -->
