@@ -88,9 +88,9 @@ I'm a full-stack developer in Ho Chi Minh City with 4+ years of experience, curr
 
 <!-- activity:start -->
 ```text
-Python      ██████████████░░░░░░  70%
+Python      ███████████████░░░░░  73%
 HTML        ███░░░░░░░░░░░░░░░░░  15%
-PHP         █░░░░░░░░░░░░░░░░░░░   7%
+PHP         █░░░░░░░░░░░░░░░░░░░   6%
 JavaScript  █░░░░░░░░░░░░░░░░░░░   2%
 Shell       █░░░░░░░░░░░░░░░░░░░   2%
 ```
