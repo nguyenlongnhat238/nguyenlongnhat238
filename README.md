@@ -88,12 +88,12 @@ I'm a full-stack developer in Ho Chi Minh City with 4+ years of experience, curr
 
 <!-- activity:start -->
 ```text
-Python      ███████████████░░░░░  74%
-HTML        ███░░░░░░░░░░░░░░░░░  14%
+Python      ███████████████░░░░░  76%
+HTML        ███░░░░░░░░░░░░░░░░░  13%
 PHP         █░░░░░░░░░░░░░░░░░░░   5%
 JavaScript  █░░░░░░░░░░░░░░░░░░░   2%
 Shell       █░░░░░░░░░░░░░░░░░░░   2%
 ```
 
-Latest projects: **[keel](https://github.com/nguyenlongnhat238/keel)** (Python, Dec 2026), **[flask-sample-project](https://github.com/nguyenlongnhat238/flask-sample-project)** (Python, Dec 2026), **[django-sample-project](https://github.com/nguyenlongnhat238/django-sample-project)** (Python, Dec 2026), **[dockerize-everything](https://github.com/nguyenlongnhat238/dockerize-everything)** (Shell, Dec 2026)
+Latest projects: **[keel](https://github.com/nguyenlongnhat238/keel)** (Python, Jan 2027), **[flask-sample-project](https://github.com/nguyenlongnhat238/flask-sample-project)** (Python, Dec 2026), **[django-sample-project](https://github.com/nguyenlongnhat238/django-sample-project)** (Python, Dec 2026), **[dockerize-everything](https://github.com/nguyenlongnhat238/dockerize-everything)** (Shell, Dec 2026)
 <!-- activity:end -->
